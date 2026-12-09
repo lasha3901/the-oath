@@ -19,6 +19,10 @@ Usage:
       Exit 0: official sources match the published answers.
       Exit 1: something changed, or a source could not be parsed (report explains).
       Used by the scheduled GitHub Action, which opens an issue instead of publishing.
+  collect_dynamic_answers.py --check api/v1/dynamic_answers.json --report report.md --update
+      Same check; when answers changed, also rewrites the checked file with the fresh
+      answers marked "approved". The Action puts that file in a pull request, so merging
+      the pull request is the human review (nothing reaches main without it).
 
 Standard library only.
 """
@@ -217,6 +221,7 @@ def main():
     parser.add_argument("--check")
     parser.add_argument("--report", default="report.md")
     parser.add_argument("--jurisdictions", default="api/v1/jurisdictions.json")
+    parser.add_argument("--update", action="store_true", help="with --check: rewrite the file when answers changed")
     args = parser.parse_args()
     jurisdictions = load_jurisdictions(args.jurisdictions)
 
@@ -245,7 +250,16 @@ def main():
         if old == new:
             print("Official sources match the published answers." + (" (USCIS skipped)" if warnings else ""))
             return 0
-        lines = ["## Official answers may have changed", "", "Nothing was published. Review against the official sources, then update and approve `api/v1/dynamic_answers.json`.", ""]
+        if args.update:
+            # The pull request is the review step; merging it publishes this file.
+            fresh["reviewStatus"] = "approved"
+            with open(args.check, "w", encoding="utf-8") as handle:
+                json.dump(fresh, handle, ensure_ascii=False, indent=2)
+                handle.write("\n")
+            intro = "Nothing is published until this pull request is merged. Compare each change with the official sources below, then merge."
+        else:
+            intro = "Nothing was published. Review against the official sources, then update and approve `api/v1/dynamic_answers.json`."
+        lines = ["## Official answers may have changed", "", intro, ""]
         for version in sorted(set(old["national"]) | set(new["national"])):
             for key in sorted(set(old["national"].get(version, {})) | set(new["national"].get(version, {}))):
                 a, b = old["national"].get(version, {}).get(key), new["national"].get(version, {}).get(key)
