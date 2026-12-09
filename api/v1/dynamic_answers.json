@@ -1,31 +1,31 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "2026-11-09.2250",
-  "publishedAt": "2026-11-09T22:50:39Z",
-  "reviewBy": "2027-02-07",
+  "dataVersion": "2026-12-09.0153",
+  "publishedAt": "2026-12-09T01:53:05Z",
+  "reviewBy": "2027-03-09",
   "reviewStatus": "approved",
   "sources": [
     {
       "id": "uscis-testupdates",
       "url": "https://www.uscis.gov/citizenship/testupdates",
-      "retrievedAt": "2026-11-09T22:50:39Z",
+      "retrievedAt": "2026-12-09T01:53:05Z",
       "lastReviewed": "09/18/2025"
     },
     {
       "id": "senate-members",
       "url": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-      "retrievedAt": "2026-11-09T22:50:39Z"
+      "retrievedAt": "2026-12-09T01:53:05Z"
     },
     {
       "id": "usagov-states",
       "url": "https://www.usa.gov/states-and-territories",
-      "retrievedAt": "2026-11-09T22:50:39Z"
+      "retrievedAt": "2026-12-09T01:53:05Z"
     },
     {
       "id": "house-clerk-members",
       "url": "https://clerk.house.gov/xml/lists/MemberData.xml",
-      "retrievedAt": "2026-11-09T22:50:39Z",
-      "lastReviewed": "November 3, 2026"
+      "retrievedAt": "2026-12-09T01:53:05Z",
+      "lastReviewed": "December 3, 2026"
     }
   ],
   "national": {
@@ -398,8 +398,8 @@
         "J. Kevin Stitt"
       ],
       "senators": [
-        "Alan Armstrong",
-        "James Lankford"
+        "James Lankford",
+        "Kevin Hern"
       ]
     },
     "OR": {
@@ -720,9 +720,7 @@
     "CA-33": [
       "Pete Aguilar"
     ],
-    "CA-34": [
-      "Jimmy Gomez"
-    ],
+    "CA-34": [],
     "CA-35": [
       "Norma J. Torres"
     ],
@@ -1505,7 +1503,7 @@
       "Mike Carey"
     ],
     "OK-01": [
-      "Kevin Hern"
+      "Mark Tedford"
     ],
     "OK-02": [
       "Josh Brecheen"
