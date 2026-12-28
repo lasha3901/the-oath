@@ -1,31 +1,31 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "2026-12-09.0153",
-  "publishedAt": "2026-12-09T01:53:05Z",
-  "reviewBy": "2027-03-09",
+  "dataVersion": "2026-12-28.2351",
+  "publishedAt": "2026-12-28T23:51:42Z",
+  "reviewBy": "2027-03-28",
   "reviewStatus": "approved",
   "sources": [
     {
       "id": "uscis-testupdates",
       "url": "https://www.uscis.gov/citizenship/testupdates",
-      "retrievedAt": "2026-12-09T01:53:05Z",
+      "retrievedAt": "2026-12-28T23:51:42Z",
       "lastReviewed": "09/18/2025"
     },
     {
       "id": "senate-members",
       "url": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-      "retrievedAt": "2026-12-09T01:53:05Z"
+      "retrievedAt": "2026-12-28T23:51:42Z"
     },
     {
       "id": "usagov-states",
       "url": "https://www.usa.gov/states-and-territories",
-      "retrievedAt": "2026-12-09T01:53:05Z"
+      "retrievedAt": "2026-12-28T23:51:42Z"
     },
     {
       "id": "house-clerk-members",
       "url": "https://clerk.house.gov/xml/lists/MemberData.xml",
-      "retrievedAt": "2026-12-09T01:53:05Z",
-      "lastReviewed": "December 3, 2026"
+      "retrievedAt": "2026-12-28T23:51:42Z",
+      "lastReviewed": "December 22, 2026"
     }
   ],
   "national": {
@@ -390,7 +390,7 @@
       ],
       "senators": [
         "Bernie Moreno",
-        "Jon Husted"
+        "Sherrod Brown"
       ]
     },
     "OK": {
@@ -784,9 +784,7 @@
     "CO-03": [
       "Jeff Hurd"
     ],
-    "CO-04": [
-      "Lauren Boebert"
-    ],
+    "CO-04": [],
     "CO-05": [
       "Jeff Crank"
     ],
